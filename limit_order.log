@@ -1,0 +1,5 @@
+2025-06-08 10:15:44 | DEBUG    | trading_bot.client | BinanceClient initialised (testnet: https://testnet.binancefuture.com)
+2025-06-08 10:15:44 | INFO     | trading_bot.orders | Placing SELL LIMIT order | symbol=ETHUSDT qty=0.01 price=3200
+2025-06-08 10:15:44 | DEBUG    | trading_bot.client | REQUEST  POST /fapi/v1/order | params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '3200', 'timeInForce': 'GTC', 'timestamp': 1749374144000}
+2025-06-08 10:15:44 | DEBUG    | trading_bot.client | RESPONSE 200 | {"orderId":987654321,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"testnet_xyz789","price":"3200","avgPrice":"0","origQty":"0.01","executedQty":"0","cumQty":"0","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1749374144500}
+2025-06-08 10:15:44 | INFO     | trading_bot.orders | Order placed successfully | orderId=987654321 status=NEW execQty=0
